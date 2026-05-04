@@ -46,13 +46,13 @@ if secao == "Visão Geral":
     pct_no_prazo = (1 - entregues["atrasado"].mean()) * 100
 
     c1, c2, c3, c4 = st.columns(4)
-    c1.metric("Total de Pedidos", f"{len(pedidos_ativos):,.0f}")
+    c1.metric("Total de pedidos", f"{len(pedidos_ativos):,.0f}")
     c2.metric("GMV Total", f"R$ {gmv / 1e6:.1f}M")
     c3.metric("CSAT Médio", f"{csat_medio:.2f} / 5,0")
-    c4.metric("Pedidos no Prazo", f"{pct_no_prazo:.1f}%")
+    c4.metric("Pedidos no prazo", f"{pct_no_prazo:.1f}%")
 
     st.markdown("---")
-    st.subheader("Principais Achados")
+    st.subheader("Principais achados")
     st.markdown(
         """
         1. **Desigualdade regional significativa** — Estados do Norte e Nordeste apresentam CSAT
@@ -102,7 +102,7 @@ elif secao == "Panorama Regional":
     st.markdown("---")
 
     # Gap de oferta
-    st.subheader("Desproporção entre Demanda e Oferta de Sellers")
+    st.subheader("Desproporção entre demanda e oferta de sellers")
     st.caption(
         "Índice calculado como **pedidos / número de sellers no estado**. "
         "Um valor alto indica que poucos sellers precisam atender muita demanda local — "
@@ -121,7 +121,7 @@ elif secao == "Panorama Regional":
     st.markdown("---")
 
     # Tabela síntese por estado
-    st.subheader("Tabela Síntese por Estado")
+    st.subheader("Tabela síntese por Estado")
     st.dataframe(
         charts.tabela_resumo_estados(resumo_estados),
         use_container_width=True,
@@ -191,7 +191,7 @@ elif secao == "Síntese para Investidores":
     )
 
     st.markdown("---")
-    st.subheader("Recomendações Acionáveis")
+    st.subheader("Recomendações acionáveis")
 
     recomendacoes = pd.DataFrame(
         {

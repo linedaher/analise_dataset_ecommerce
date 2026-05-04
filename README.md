@@ -4,11 +4,7 @@ Aplicativo de análise interativa do **Brazilian E-Commerce Public Dataset by Ol
 
 ## Demonstração
 
-```
-streamlit run app.py
-```
-
-Acesse em `http://localhost:8501`.
+Acesse o app em produção: **[dataset-ecommerce.streamlit.app](https://dataset-ecommerce.streamlit.app/)**
 
 ## Pré-requisitos
 
@@ -32,6 +28,8 @@ export KAGGLE_API_TOKEN=seu_token_aqui
 # 4. Execute o app
 streamlit run app.py
 ```
+
+Acesse em `http://localhost:8501`.
 
 Na primeira execução, o app baixa automaticamente:
 - O dataset Olist via `kagglehub` (~43 MB, salvo em cache)
